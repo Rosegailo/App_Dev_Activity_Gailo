@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Campus Events</string>
+
+    <!-- Main screen -->
+    <string name="main_heading">Campus Events</string>
+    <string name="label_event_title">Event title</string>
+    <string name="hint_event_title">e.g., Campus Tech Expo</string>
+    <string name="label_seats">Available seats</string>
+    <string name="hint_seats">e.g., 40</string>
+    <string name="open_details">View event details</string>
+
+    <!-- Details screen -->
+    <string name="details_heading">Event Details</string>
+    <string name="open_map">Open venue in Maps</string>
+</resources>

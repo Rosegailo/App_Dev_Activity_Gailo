@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.CampusEvents" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize the dark theme here. -->
+    </style>
+</resources>

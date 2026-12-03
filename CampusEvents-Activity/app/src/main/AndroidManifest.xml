@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="geo" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CampusEvents">
+
+        <!-- TODO 1 (Part A · lab slide 8): register EventDetailsActivity here.
+             Add an <activity> element whose name is ".EventDetailsActivity"
+             and set android:exported to "false" (only this app opens it).
+             Without this entry, tapping "View event details" crashes with
+             ActivityNotFoundException. Keep the MainActivity entry below as is. -->
+        <activity
+            android:name=".EventDetailsActivity"
+            android:exported="false"/>
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
